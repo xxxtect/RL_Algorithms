@@ -1,6 +1,6 @@
-# 强化学习算法教学示例
+# 强化学习进阶算法笔记
 
-本仓库包含三种经典的深度强化学习算法实现，使用 PyTorch 编写，代码简洁并带有详细中文注释，适合作为强化学习入门的教学示例。
+本仓库包含三种经典的深度强化学习算法实现。
 
 ---
 
@@ -217,53 +217,3 @@ python D:\RL_Algorithms\DDPG_SAC\ddpg_sac.py
 
 ---
 
-## 超参数参考
-
-### DQN
-```python
-learning_rate=0.001, gamma=0.99, 
-epsilon=1.0, epsilon_min=0.01, epsilon_decay=0.995,
-buffer_capacity=10000, batch_size=64
-```
-
-### PPO
-```python
-learning_rate=3e-4, gamma=0.99, lam=0.95,
-clip_epsilon=0.2, k_epochs=10,
-entropy_coef=0.01, value_coef=0.5
-```
-
-### DDPG
-```python
-actor_lr=1e-4, critic_lr=1e-3, gamma=0.99,
-tau=0.005, noise_std=0.1, batch_size=256
-```
-
-### SAC
-```python
-actor_lr=3e-4, critic_lr=3e-4, alpha_lr=3e-4,
-gamma=0.99, tau=0.005, batch_size=256
-```
-
----
-
-## 算法选择指南
-
-| 需求 | 推荐算法 |
-|------|----------|
-| 离散动作空间 | DQN 或 PPO |
-| 连续动作空间 | SAC (优先) 或 DDPG |
-| 训练稳定性 | SAC > PPO > DDPG > DQN |
-| 样本效率 | SAC > DDPG > PPO > DQN |
-| 实现简单性 | DQN > PPO > DDPG > SAC |
-
----
-
-## 参考资源
-
-- [DQN 论文](https://arxiv.org/abs/1312.5602)
-- [PPO 论文](https://arxiv.org/abs/1707.06347)
-- [DDPG 论文](https://arxiv.org/abs/1509.02971)
-- [SAC 论文](https://arxiv.org/abs/1812.05905)
-- [Gymnasium 文档](https://gymnasium.farama.org/)
-- [PyTorch 文档](https://pytorch.org/docs/)
